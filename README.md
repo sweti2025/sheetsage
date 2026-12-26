@@ -6,6 +6,9 @@ SheetSage is an AI agent, not a chat box. You hand it a CSV. It profiles the dat
 
 Built for the AI Agent Hackathon 2026 (Cosmicraft Labs, on Unstop).
 
+**Live app:** https://sheetsage-zeta.vercel.app  
+**Demo video (58s, captioned):** https://sheetsage-zeta.vercel.app/sheetsage-demo.mp4
+
 ---
 
 ## The problem

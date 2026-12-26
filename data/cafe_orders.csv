@@ -1,0 +1,482 @@
+order_date,channel,city,product,units,unit_price,discount_pct,revenue,returned,delivery_minutes
+2026-07-01,Website,Delhi,Cold Brew,1,220,15,187.0,0,49
+2026-07-01,Website,Kolkata,Cold Brew,4,220,10,792.0,0,37
+2026-07-02,Instagram,Pune,Merch,1,650,0,650.0,0,47
+2026-07-02,Website,Bengaluru,Beans 250g,1,480,0,480.0,0,58
+2026-07-04,WhatsApp,Pune,Filter Coffee,1,120,0,120.0,0,22
+2026-07-05,Walk-in,Bengaluru,Snacks,2,90,10,162.0,0,
+2026-07-05,Walk-in,Kolkata,Cold Brew,2,220,20,352.0,0,
+2026-07-06,Website,Bengaluru,Snacks,3,90,20,216.0,0,30
+2026-07-07,Instagram,Kolkata,Filter Coffee,3,120,10,324.0,1,39
+2026-07-07,WhatsApp,Kolkata,Beans 250g,1,480,15,408.0,0,49
+2026-07-08,Walk-in,Delhi,Filter Coffee,1,120,5,114.0,0,
+2026-07-08,Walk-in,Delhi,Snacks,4,90,5,342.0,0,
+2026-07-08,Walk-in,Kolkata,Beans 250g,2,480,0,960.0,0,
+2026-07-08,Walk-in,Kolkata,Snacks,2,90,5,171.0,0,
+2026-07-08,Website,Bengaluru,Filter Coffee,1,120,5,114.0,0,32
+2026-07-08,Website,Delhi,Merch,1,650,5,617.5,1,28
+2026-07-08,WhatsApp,Mumbai,Filter Coffee,2,120,5,228.0,0,57
+2026-07-09,Instagram,Kolkata,Cold Brew,1,220,5,209.0,1,30
+2026-07-09,Walk-in,Mumbai,Cold Brew,1,220,0,220.0,0,
+2026-07-09,Website,Kolkata,Beans 250g,1,480,0,480.0,0,43
+2026-07-09,WhatsApp,Bengaluru,Cold Brew,1,220,0,220.0,0,40
+2026-07-10,Instagram,Pune,Snacks,1,90,5,85.5,0,46
+2026-07-10,WhatsApp,Kolkata,Filter Coffee,1,120,20,96.0,0,29
+2026-07-10,WhatsApp,Kolkata,Filter Coffee,2,120,15,204.0,0,40
+2026-07-10,WhatsApp,Kolkata,Snacks,3,90,0,270.0,0,32
+2026-07-11,Instagram,Kolkata,Beans 250g,1,480,20,384.0,0,42
+2026-07-11,Walk-in,Kolkata,Filter Coffee,3,120,10,324.0,0,
+2026-07-11,Website,Delhi,Cold Brew,1,220,0,220.0,0,46
+2026-07-11,Website,Delhi,Cold Brew,2,220,0,440.0,0,57
+2026-07-11,WhatsApp,Bengaluru,Snacks,1,90,0,90.0,0,44
+2026-07-11,WhatsApp,Kolkata,Beans 250g,3,480,5,1368.0,0,36
+2026-07-12,Instagram,Delhi,Cold Brew,1,220,15,187.0,0,48
+2026-07-12,WhatsApp,Delhi,Cold Brew,1,220,0,220.0,0,29
+2026-07-13,Instagram,Bengaluru,Filter Coffee,1,120,20,96.0,0,29
+2026-07-13,Instagram,Delhi,Cold Brew,4,220,10,792.0,0,49
+2026-07-13,Instagram,Kolkata,Beans 250g,3,480,5,1368.0,0,21
+2026-07-13,Walk-in,Bengaluru,Beans 250g,1,480,15,408.0,0,
+2026-07-13,Walk-in,Kolkata,Filter Coffee,2,120,0,240.0,0,
+2026-07-13,Walk-in,Kolkata,Snacks,1,90,5,85.5,0,
+2026-07-13,Website,Mumbai,Cold Brew,2,220,0,440.0,0,56
+2026-07-14,Instagram,Bengaluru,Snacks,3,90,10,243.0,0,34
+2026-07-14,Website,Bengaluru,Filter Coffee,1,120,15,102.0,0,39
+2026-07-14,Website,Delhi,Merch,2,650,10,1170.0,1,57
+2026-07-14,Website,Kolkata,Filter Coffee,1,120,5,114.0,0,32
+2026-07-14,WhatsApp,Kolkata,Cold Brew,2,220,10,396.0,1,29
+2026-07-15,Website,Kolkata,Cold Brew,1,220,10,198.0,0,42
+2026-07-16,Instagram,Kolkata,Snacks,1,90,15,76.5,1,25
+2026-07-16,WhatsApp,Kolkata,Filter Coffee,2,120,0,240.0,0,48
+2026-07-17,Website,Kolkata,Snacks,3,90,10,243.0,1,55
+2026-07-17,WhatsApp,Bengaluru,Snacks,4,90,5,342.0,0,29
+2026-07-18,Walk-in,Delhi,Cold Brew,3,220,0,660.0,0,
+2026-07-18,Walk-in,Delhi,Filter Coffee,2,120,10,216.0,0,
+2026-07-18,Website,Kolkata,Beans 250g,4,480,20,1536.0,0,41
+2026-07-18,Website,Kolkata,Cold Brew,5,220,0,1100.0,0,47
+2026-07-19,Walk-in,Bengaluru,Cold Brew,1,220,5,209.0,0,
+2026-07-19,Website,Kolkata,Cold Brew,3,220,15,561.0,0,39
+2026-07-19,WhatsApp,Bengaluru,Filter Coffee,1,120,0,120.0,0,46
+2026-07-20,Instagram,Bengaluru,Cold Brew,1,220,10,198.0,0,49
+2026-07-20,Instagram,Kolkata,Filter Coffee,3,120,5,342.0,1,41
+2026-07-20,Website,Kolkata,Beans 250g,1,480,0,480.0,0,38
+2026-07-21,Walk-in,Delhi,Snacks,1,90,5,85.5,0,
+2026-07-22,Walk-in,Kolkata,Filter Coffee,3,120,20,288.0,0,
+2026-07-23,Walk-in,Delhi,Snacks,1,90,10,81.0,0,
+2026-07-23,Website,Bengaluru,Snacks,2,90,0,180.0,0,42
+2026-07-23,Website,Bengaluru,Snacks,3,90,15,229.5,0,37
+2026-07-23,Website,Kolkata,Cold Brew,5,220,0,1100.0,0,31
+2026-07-23,Website,Kolkata,Filter Coffee,1,120,5,114.0,0,33
+2026-07-23,WhatsApp,Delhi,Cold Brew,1,220,15,187.0,1,49
+2026-07-24,Instagram,Delhi,Beans 250g,1,480,0,480.0,0,26
+2026-07-24,Instagram,Mumbai,Filter Coffee,1,120,10,108.0,1,60
+2026-07-24,Website,Bengaluru,Beans 250g,4,480,10,1728.0,0,42
+2026-07-24,Website,Bengaluru,Snacks,2,90,5,171.0,0,35
+2026-07-25,Instagram,Bengaluru,Snacks,1,90,20,72.0,1,23
+2026-07-25,Website,Kolkata,Cold Brew,1,220,5,209.0,0,35
+2026-07-25,Website,Pune,Snacks,2,90,5,171.0,0,52
+2026-07-25,WhatsApp,Kolkata,Cold Brew,2,220,5,418.0,0,23
+2026-07-26,Instagram,Kolkata,Snacks,3,90,25,202.5,1,50
+2026-07-26,Walk-in,Delhi,Filter Coffee,3,120,10,324.0,0,
+2026-07-27,Website,Bengaluru,Snacks,3,90,0,270.0,0,39
+2026-07-28,Instagram,Pune,Beans 250g,4,480,10,1728.0,0,41
+2026-07-28,Walk-in,Kolkata,Cold Brew,1,220,0,220.0,0,
+2026-07-28,Website,Bengaluru,Cold Brew,3,220,15,561.0,0,31
+2026-07-28,WhatsApp,Kolkata,Merch,2,650,0,1300.0,0,40
+2026-07-29,Instagram,Bengaluru,Filter Coffee,2,120,5,228.0,0,39
+2026-07-30,Instagram,Kolkata,Cold Brew,1,220,5,209.0,0,48
+2026-07-30,Website,Delhi,Cold Brew,2,220,0,440.0,0,49
+2026-07-30,WhatsApp,Pune,Filter Coffee,2,120,10,216.0,0,50
+2026-08-01,Instagram,Delhi,Filter Coffee,3,120,5,342.0,1,42
+2026-08-01,Instagram,Kolkata,Beans 250g,3,480,10,1296.0,0,32
+2026-08-01,Walk-in,Delhi,Beans 250g,1,480,5,456.0,1,
+2026-08-02,Walk-in,Kolkata,Snacks,1,90,5,85.5,0,
+2026-08-03,Instagram,Bengaluru,Cold Brew,1,220,0,220.0,0,24
+2026-08-03,Website,Delhi,Merch,5,650,0,3250.0,0,57
+2026-08-03,WhatsApp,Kolkata,Snacks,3,90,0,270.0,0,26
+2026-08-04,Walk-in,Kolkata,Beans 250g,1,480,0,480.0,0,
+2026-08-04,Website,Mumbai,Cold Brew,1,220,5,209.0,0,60
+2026-08-05,Instagram,Kolkata,Cold Brew,2,220,5,418.0,0,38
+2026-08-06,Instagram,Bengaluru,Beans 250g,2,480,10,864.0,1,29
+2026-08-06,Instagram,Delhi,Cold Brew,1,220,15,187.0,0,22
+2026-08-06,Instagram,Kolkata,Beans 250g,1,480,0,480.0,0,24
+2026-08-06,Walk-in,Mumbai,Filter Coffee,1,120,15,102.0,0,
+2026-08-06,Walk-in,Mumbai,Filter Coffee,4,120,10,432.0,0,
+2026-08-06,Website,Kolkata,Filter Coffee,3,120,0,360.0,0,33
+2026-08-06,WhatsApp,Kolkata,Cold Brew,2,220,10,396.0,0,30
+2026-08-07,WhatsApp,Kolkata,Beans 250g,2,480,5,912.0,0,28
+2026-08-08,Walk-in,Kolkata,Beans 250g,1,480,0,480.0,0,
+2026-08-08,Website,Kolkata,Beans 250g,1,480,15,408.0,0,37
+2026-08-08,Website,Kolkata,Filter Coffee,1,120,0,120.0,0,56
+2026-08-08,Website,Kolkata,Snacks,2,90,0,180.0,0,37
+2026-08-09,Instagram,Kolkata,Filter Coffee,2,120,0,240.0,0,42
+2026-08-09,Website,Bengaluru,Snacks,1,90,0,90.0,0,49
+2026-08-09,Website,Kolkata,Filter Coffee,1,120,15,102.0,0,35
+2026-08-09,WhatsApp,Kolkata,Filter Coffee,2,120,5,228.0,0,41
+2026-08-10,Instagram,Bengaluru,Filter Coffee,2,120,10,216.0,0,44
+2026-08-10,Instagram,Kolkata,Beans 250g,1,480,20,384.0,1,37
+2026-08-10,Instagram,Kolkata,Filter Coffee,2,120,10,216.0,0,36
+2026-08-10,Website,Mumbai,Cold Brew,1,220,0,220.0,0,73
+2026-08-11,Instagram,Delhi,Cold Brew,1,220,10,198.0,0,28
+2026-08-11,Instagram,Kolkata,Beans 250g,1,480,15,408.0,0,31
+2026-08-11,Instagram,Kolkata,Cold Brew,4,220,10,792.0,0,24
+2026-08-11,Website,Bengaluru,Filter Coffee,1,120,0,120.0,1,52
+2026-08-12,Instagram,Kolkata,Filter Coffee,2,120,15,204.0,0,44
+2026-08-12,Walk-in,Kolkata,Beans 250g,2,480,5,912.0,0,
+2026-08-12,Walk-in,Kolkata,Filter Coffee,5,120,10,540.0,0,
+2026-08-12,Website,Kolkata,Merch,3,650,0,1950.0,0,40
+2026-08-12,Website,Kolkata,Snacks,1,90,0,90.0,0,34
+2026-08-13,Instagram,Kolkata,Beans 250g,1,480,15,408.0,0,30
+2026-08-13,Walk-in,Bengaluru,Filter Coffee,1,120,10,108.0,0,
+2026-08-13,Walk-in,Kolkata,Beans 250g,2,480,10,864.0,0,
+2026-08-13,Walk-in,Kolkata,Filter Coffee,3,120,20,288.0,0,
+2026-08-14,Website,Bengaluru,Cold Brew,1,220,10,198.0,0,43
+2026-08-14,Website,Kolkata,Cold Brew,1,220,0,220.0,0,34
+2026-08-14,Website,Mumbai,Beans 250g,3,480,20,1152.0,0,56
+2026-08-15,Instagram,Kolkata,Snacks,4,90,10,324.0,0,31
+2026-08-15,Walk-in,Kolkata,Cold Brew,1,220,5,209.0,0,
+2026-08-16,Instagram,Kolkata,Cold Brew,2,220,20,352.0,0,44
+2026-08-16,Instagram,Kolkata,Merch,2,650,10,1170.0,0,20
+2026-08-16,Instagram,Kolkata,Merch,2,650,10,1170.0,0,27
+2026-08-16,Website,Bengaluru,Cold Brew,1,220,10,198.0,0,47
+2026-08-16,Website,Pune,Filter Coffee,1,120,0,120.0,0,51
+2026-08-16,WhatsApp,Bengaluru,Filter Coffee,2,120,0,240.0,0,45
+2026-08-16,WhatsApp,Kolkata,Filter Coffee,2,120,15,204.0,0,29
+2026-08-17,Walk-in,Bengaluru,Merch,2,650,5,1235.0,0,
+2026-08-17,WhatsApp,Bengaluru,Beans 250g,3,480,0,1440.0,0,21
+2026-08-18,Instagram,Kolkata,Filter Coffee,1,120,0,120.0,0,24
+2026-08-19,Instagram,Delhi,Cold Brew,3,220,0,660.0,1,21
+2026-08-19,Walk-in,Mumbai,Beans 250g,1,480,5,456.0,0,
+2026-08-19,Website,Kolkata,Snacks,1,90,20,72.0,0,33
+2026-08-19,Website,Mumbai,Cold Brew,3,220,10,594.0,0,66
+2026-08-20,Instagram,Bengaluru,Filter Coffee,1,120,15,102.0,0,32
+2026-08-20,Instagram,Delhi,Filter Coffee,2,120,5,228.0,1,49
+2026-08-20,WhatsApp,Mumbai,Cold Brew,1,220,0,220.0,0,53
+2026-08-21,Instagram,Kolkata,Beans 250g,2,480,15,816.0,1,27
+2026-08-21,Instagram,Kolkata,Cold Brew,5,220,15,935.0,0,45
+2026-08-21,Instagram,Kolkata,Snacks,1,90,10,81.0,0,42
+2026-08-21,Instagram,Kolkata,Snacks,1,90,10,81.0,1,30
+2026-08-21,Walk-in,Delhi,Filter Coffee,1,120,5,114.0,0,
+2026-08-21,Walk-in,Kolkata,Cold Brew,1,220,0,220.0,0,
+2026-08-21,Walk-in,Kolkata,Cold Brew,1,220,0,220.0,0,
+2026-08-21,WhatsApp,Bengaluru,Cold Brew,2,220,0,440.0,0,33
+2026-08-21,WhatsApp,Mumbai,Snacks,2,90,10,162.0,0,59
+2026-08-22,Instagram,Bengaluru,Snacks,2,90,20,144.0,0,45
+2026-08-22,Walk-in,Mumbai,Filter Coffee,1,120,5,114.0,0,
+2026-08-22,Website,Bengaluru,Cold Brew,2,220,0,440.0,0,46
+2026-08-22,Website,Kolkata,Merch,4,650,10,2340.0,0,52
+2026-08-23,Walk-in,Pune,Filter Coffee,1,120,0,120.0,0,
+2026-08-23,WhatsApp,Kolkata,Cold Brew,1,220,0,220.0,0,47
+2026-08-24,Walk-in,Kolkata,Cold Brew,4,220,10,792.0,0,
+2026-08-25,Website,Bengaluru,Cold Brew,4,220,15,748.0,0,33
+2026-08-25,Website,Kolkata,Cold Brew,5,220,0,1100.0,0,57
+2026-08-25,Website,Mumbai,Filter Coffee,2,120,0,240.0,0,69
+2026-08-26,Website,Bengaluru,Filter Coffee,3,120,10,324.0,0,57
+2026-08-26,Website,Bengaluru,Merch,1,650,15,552.5,0,58
+2026-08-26,Website,Kolkata,Beans 250g,1,480,15,408.0,0,54
+2026-08-26,Website,Mumbai,Cold Brew,1,220,0,220.0,0,69
+2026-08-27,Instagram,Kolkata,Cold Brew,1,220,10,198.0,1,49
+2026-08-27,Instagram,Mumbai,Cold Brew,2,220,15,374.0,0,54
+2026-08-27,Walk-in,Kolkata,Beans 250g,3,480,10,1296.0,0,
+2026-08-27,Website,Bengaluru,Beans 250g,4,480,10,1728.0,0,52
+2026-08-27,WhatsApp,Kolkata,Cold Brew,1,220,0,220.0,0,36
+2026-08-28,WhatsApp,Kolkata,Cold Brew,2,220,0,440.0,0,37
+2026-08-28,WhatsApp,Pune,Cold Brew,1,220,0,220.0,0,41
+2026-08-29,WhatsApp,Pune,Filter Coffee,1,120,5,114.0,0,44
+2026-08-30,Instagram,Kolkata,Beans 250g,3,480,15,1224.0,1,27
+2026-08-31,Walk-in,Kolkata,Cold Brew,4,220,0,880.0,0,
+2026-08-31,Website,Delhi,Cold Brew,2,220,10,396.0,1,50
+2026-08-31,Website,Kolkata,Cold Brew,3,220,0,660.0,0,28
+2026-08-31,WhatsApp,Bengaluru,Cold Brew,1,220,0,220.0,0,45
+2026-09-01,Walk-in,Kolkata,Snacks,1,90,5,85.5,0,
+2026-09-01,WhatsApp,Bengaluru,Cold Brew,1,220,10,198.0,0,45
+2026-09-01,WhatsApp,Delhi,Cold Brew,2,220,10,396.0,0,32
+2026-09-01,WhatsApp,Kolkata,Filter Coffee,2,120,0,240.0,0,24
+2026-09-02,Instagram,Mumbai,Filter Coffee,1,120,5,114.0,0,61
+2026-09-03,Website,Bengaluru,Snacks,1,90,5,85.5,0,29
+2026-09-04,Instagram,Kolkata,Beans 250g,1,480,10,432.0,0,42
+2026-09-04,Website,Kolkata,Beans 250g,1,480,0,480.0,0,29
+2026-09-04,WhatsApp,Bengaluru,Beans 250g,4,480,0,1920.0,0,43
+2026-09-05,Instagram,Bengaluru,Filter Coffee,2,120,5,228.0,1,42
+2026-09-05,Walk-in,Kolkata,Cold Brew,1,220,5,209.0,0,
+2026-09-05,Website,Bengaluru,Filter Coffee,2,120,10,216.0,0,55
+2026-09-05,Website,Kolkata,Snacks,1,90,0,90.0,0,33
+2026-09-06,Instagram,Delhi,Filter Coffee,1,120,25,90.0,1,37
+2026-09-06,Walk-in,Kolkata,Snacks,4,90,5,342.0,0,
+2026-09-06,Website,Bengaluru,Beans 250g,1,480,15,408.0,0,46
+2026-09-06,Website,Mumbai,Cold Brew,3,220,10,594.0,0,64
+2026-09-06,WhatsApp,Delhi,Merch,1,650,10,585.0,0,45
+2026-09-07,Instagram,Kolkata,Cold Brew,2,220,0,440.0,0,23
+2026-09-07,Instagram,Mumbai,Merch,1,650,10,585.0,0,65
+2026-09-07,Website,Bengaluru,Merch,1,650,10,585.0,0,55
+2026-09-08,Instagram,Kolkata,Merch,1,650,15,552.5,0,42
+2026-09-08,Instagram,Mumbai,Beans 250g,4,480,5,1824.0,0,35
+2026-09-08,WhatsApp,Delhi,Cold Brew,2,220,0,440.0,1,42
+2026-09-09,Instagram,Bengaluru,Filter Coffee,4,120,15,408.0,0,48
+2026-09-09,Instagram,Kolkata,Filter Coffee,2,120,5,228.0,0,33
+2026-09-09,Walk-in,Kolkata,Cold Brew,1,220,5,209.0,0,
+2026-09-09,Website,Kolkata,Beans 250g,2,480,0,960.0,0,28
+2026-09-09,Website,Kolkata,Snacks,2,90,15,153.0,1,50
+2026-09-10,Instagram,Kolkata,Filter Coffee,1,120,0,120.0,0,38
+2026-09-10,Instagram,Pune,Snacks,3,90,25,202.5,0,30
+2026-09-10,Walk-in,Delhi,Snacks,2,90,0,180.0,0,
+2026-09-13,WhatsApp,Kolkata,Filter Coffee,3,120,20,288.0,0,29
+2026-09-14,Instagram,Pune,Filter Coffee,4,120,10,432.0,0,46
+2026-09-14,Website,Delhi,Filter Coffee,2,120,5,228.0,0,53
+2026-09-14,Website,Kolkata,Beans 250g,3,480,0,1440.0,0,44
+2026-09-14,Website,Kolkata,Cold Brew,1,220,0,220.0,0,45
+2026-09-14,WhatsApp,Delhi,Snacks,2,90,10,162.0,0,42
+2026-09-15,Instagram,Bengaluru,Filter Coffee,1,120,5,114.0,0,34
+2026-09-15,Website,Kolkata,Snacks,2,90,10,162.0,1,44
+2026-09-16,Walk-in,Bengaluru,Filter Coffee,1,120,10,108.0,0,
+2026-09-16,Walk-in,Delhi,Beans 250g,1,480,0,480.0,0,
+2026-09-16,Walk-in,Delhi,Filter Coffee,1,120,10,108.0,1,
+2026-09-16,Walk-in,Delhi,Snacks,3,90,5,256.5,0,
+2026-09-16,Walk-in,Kolkata,Snacks,4,90,10,324.0,0,
+2026-09-17,WhatsApp,Kolkata,Beans 250g,2,480,0,960.0,0,23
+2026-09-18,Instagram,Pune,Cold Brew,1,220,0,220.0,0,29
+2026-09-18,WhatsApp,Bengaluru,Cold Brew,1,220,10,198.0,0,45
+2026-09-18,WhatsApp,Delhi,Filter Coffee,1,120,0,120.0,0,45
+2026-09-18,WhatsApp,Kolkata,Cold Brew,3,220,0,660.0,0,37
+2026-09-18,WhatsApp,Kolkata,Snacks,2,90,0,180.0,0,38
+2026-09-20,Instagram,Bengaluru,Cold Brew,2,220,15,374.0,0,37
+2026-09-20,Website,Kolkata,Filter Coffee,2,120,10,216.0,0,44
+2026-09-21,Walk-in,Kolkata,Cold Brew,3,220,0,660.0,0,
+2026-09-21,Website,Bengaluru,Snacks,2,90,0,180.0,0,56
+2026-09-21,Website,Pune,Filter Coffee,1,120,0,120.0,0,43
+2026-09-21,WhatsApp,Mumbai,Filter Coffee,4,120,0,480.0,0,58
+2026-09-22,Website,Kolkata,Beans 250g,1,480,15,408.0,0,49
+2026-09-22,WhatsApp,Delhi,Cold Brew,5,220,0,1100.0,0,25
+2026-09-22,WhatsApp,Kolkata,Cold Brew,4,220,0,880.0,0,23
+2026-09-23,Walk-in,Kolkata,Filter Coffee,1,120,0,120.0,0,
+2026-09-23,Website,Mumbai,Cold Brew,1,220,5,209.0,0,49
+2026-09-24,Instagram,Kolkata,Filter Coffee,1,120,5,114.0,0,32
+2026-09-24,Instagram,Kolkata,Filter Coffee,2,120,5,228.0,1,28
+2026-09-24,Website,Kolkata,Snacks,2,90,5,171.0,0,32
+2026-09-24,Website,Pune,Beans 250g,2,480,10,864.0,0,33
+2026-09-24,WhatsApp,Pune,Filter Coffee,4,120,15,408.0,1,30
+2026-09-25,WhatsApp,Bengaluru,Filter Coffee,1,120,10,108.0,0,45
+2026-09-25,WhatsApp,Mumbai,Snacks,2,90,15,153.0,0,46
+2026-09-26,Instagram,Pune,Cold Brew,2,220,15,374.0,0,22
+2026-09-26,Walk-in,Delhi,Cold Brew,1,220,0,220.0,0,
+2026-09-26,Website,Mumbai,Filter Coffee,1,120,0,120.0,0,56
+2026-09-26,WhatsApp,Bengaluru,Beans 250g,1,480,5,456.0,0,21
+2026-09-26,WhatsApp,Kolkata,Filter Coffee,2,120,15,204.0,0,22
+2026-09-27,Instagram,Kolkata,Filter Coffee,2,120,20,192.0,0,25
+2026-09-27,WhatsApp,Kolkata,Beans 250g,4,480,5,1824.0,0,34
+2026-09-27,WhatsApp,Kolkata,Cold Brew,4,220,10,792.0,0,23
+2026-09-28,Instagram,Bengaluru,Filter Coffee,3,120,20,288.0,0,22
+2026-09-28,Instagram,Kolkata,Beans 250g,1,480,15,408.0,0,43
+2026-09-28,Instagram,Mumbai,Filter Coffee,3,120,10,324.0,0,64
+2026-09-28,Walk-in,Kolkata,Cold Brew,1,220,0,220.0,0,
+2026-09-29,Walk-in,Delhi,Snacks,2,90,10,162.0,0,
+2026-09-29,Walk-in,Pune,Cold Brew,5,220,15,935.0,0,
+2026-09-29,Website,Bengaluru,Beans 250g,1,480,5,456.0,0,41
+2026-09-30,Instagram,Kolkata,Beans 250g,1,480,15,408.0,0,27
+2026-09-30,Walk-in,Delhi,Beans 250g,4,480,15,1632.0,0,
+2026-10-01,Instagram,Kolkata,Snacks,3,90,5,256.5,0,23
+2026-10-01,Instagram,Pune,Cold Brew,1,220,15,187.0,0,31
+2026-10-01,Walk-in,Delhi,Cold Brew,2,220,0,440.0,0,
+2026-10-01,Website,Mumbai,Filter Coffee,4,120,10,432.0,0,71
+2026-10-01,WhatsApp,Kolkata,Filter Coffee,4,120,0,480.0,0,35
+2026-10-02,Website,Kolkata,Snacks,2,90,5,171.0,0,56
+2026-10-03,Instagram,Bengaluru,Filter Coffee,1,120,20,96.0,0,37
+2026-10-03,Walk-in,Kolkata,Cold Brew,1,220,10,198.0,0,
+2026-10-04,Walk-in,Bengaluru,Cold Brew,1,220,0,220.0,0,
+2026-10-04,Website,Kolkata,Cold Brew,4,220,10,792.0,0,33
+2026-10-04,Website,Kolkata,Filter Coffee,1,120,0,120.0,0,57
+2026-10-04,WhatsApp,Delhi,Cold Brew,2,220,0,440.0,0,20
+2026-10-05,Instagram,Delhi,Cold Brew,1,220,10,198.0,0,32
+2026-10-05,Walk-in,Kolkata,Cold Brew,4,220,0,880.0,0,
+2026-10-05,Website,Mumbai,Cold Brew,3,220,15,561.0,0,72
+2026-10-05,WhatsApp,Delhi,Cold Brew,1,220,5,209.0,0,23
+2026-10-05,WhatsApp,Pune,Beans 250g,2,480,10,864.0,0,31
+2026-10-06,Walk-in,Delhi,Merch,1,650,5,617.5,0,
+2026-10-06,Website,Bengaluru,Cold Brew,1,220,5,209.0,0,45
+2026-10-07,Instagram,Kolkata,Merch,3,650,10,1755.0,0,41
+2026-10-07,Instagram,Kolkata,Snacks,3,90,10,243.0,0,28
+2026-10-07,Walk-in,Delhi,Filter Coffee,1,120,10,108.0,0,
+2026-10-07,WhatsApp,Kolkata,Beans 250g,5,480,0,2400.0,0,37
+2026-10-07,WhatsApp,Mumbai,Snacks,1,90,5,85.5,1,64
+2026-10-08,Instagram,Kolkata,Snacks,1,90,10,81.0,0,49
+2026-10-09,Instagram,Kolkata,Filter Coffee,1,120,0,120.0,0,23
+2026-10-09,Instagram,Kolkata,Merch,1,650,10,585.0,0,37
+2026-10-09,Walk-in,Kolkata,Beans 250g,3,480,0,1440.0,0,
+2026-10-09,Walk-in,Kolkata,Cold Brew,1,220,0,220.0,0,
+2026-10-09,Walk-in,Kolkata,Cold Brew,1,220,10,198.0,0,
+2026-10-09,Walk-in,Pune,Filter Coffee,2,120,0,240.0,0,
+2026-10-09,WhatsApp,Kolkata,Filter Coffee,1,120,10,108.0,0,27
+2026-10-10,Website,Delhi,Beans 250g,2,480,0,960.0,0,37
+2026-10-10,Website,Delhi,Filter Coffee,2,120,0,240.0,0,44
+2026-10-10,WhatsApp,Delhi,Merch,3,650,0,1950.0,1,40
+2026-10-11,Walk-in,Bengaluru,Cold Brew,5,220,0,1100.0,0,
+2026-10-11,Website,Bengaluru,Snacks,3,90,15,229.5,0,32
+2026-10-11,WhatsApp,Delhi,Cold Brew,1,220,5,209.0,0,33
+2026-10-11,WhatsApp,Kolkata,Cold Brew,1,220,15,187.0,0,41
+2026-10-12,Walk-in,Pune,Filter Coffee,2,120,0,240.0,0,
+2026-10-12,Website,Kolkata,Snacks,1,90,5,85.5,0,34
+2026-10-12,WhatsApp,Kolkata,Filter Coffee,1,120,0,120.0,0,26
+2026-10-12,WhatsApp,Kolkata,Filter Coffee,2,120,0,240.0,0,25
+2026-10-14,Website,Delhi,Filter Coffee,1,120,5,114.0,0,29
+2026-10-14,WhatsApp,Kolkata,Cold Brew,2,220,10,396.0,0,28
+2026-10-16,Instagram,Delhi,Filter Coffee,1,120,10,108.0,0,27
+2026-10-16,Instagram,Kolkata,Snacks,4,90,20,288.0,1,39
+2026-10-16,Walk-in,Bengaluru,Beans 250g,1,480,0,480.0,0,
+2026-10-16,Website,Kolkata,Filter Coffee,1,120,5,114.0,0,28
+2026-10-17,Walk-in,Kolkata,Cold Brew,1,220,15,187.0,0,
+2026-10-17,Website,Kolkata,Merch,1,650,10,585.0,0,52
+2026-10-18,Website,Kolkata,Filter Coffee,2,120,5,228.0,0,44
+2026-10-19,Walk-in,Kolkata,Filter Coffee,1,120,15,102.0,0,
+2026-10-20,Website,Kolkata,Snacks,1,90,15,76.5,0,28
+2026-10-20,Website,Kolkata,Snacks,5,90,0,450.0,0,43
+2026-10-20,WhatsApp,Bengaluru,Beans 250g,4,480,0,1920.0,0,27
+2026-10-21,Instagram,Kolkata,Filter Coffee,1,120,15,102.0,0,29
+2026-10-21,Instagram,Kolkata,Merch,3,650,20,1560.0,0,33
+2026-10-24,Walk-in,Delhi,Filter Coffee,1,120,0,120.0,0,
+2026-10-25,Website,Bengaluru,Merch,4,650,15,2210.0,0,40
+2026-10-25,Website,Bengaluru,Snacks,1,90,0,90.0,0,38
+2026-10-25,Website,Delhi,Filter Coffee,3,120,0,360.0,0,39
+2026-10-26,Instagram,Mumbai,Filter Coffee,4,120,15,408.0,0,60
+2026-10-26,Website,Delhi,Cold Brew,1,220,5,209.0,1,50
+2026-10-27,Website,Mumbai,Filter Coffee,2,120,0,240.0,0,72
+2026-10-28,WhatsApp,Bengaluru,Cold Brew,2,220,0,440.0,0,41
+2026-10-30,Instagram,Kolkata,Filter Coffee,1,120,20,96.0,0,21
+2026-10-30,Website,Bengaluru,Filter Coffee,1,120,10,108.0,0,48
+2026-10-30,Website,Delhi,Beans 250g,4,480,0,1920.0,0,41
+2026-10-30,Website,Kolkata,Filter Coffee,1,120,10,108.0,1,35
+2026-10-31,Instagram,Delhi,Merch,5,650,10,2925.0,0,39
+2026-10-31,Walk-in,Kolkata,Beans 250g,6,480,0,2880.0,0,
+2026-10-31,Walk-in,Mumbai,Cold Brew,3,220,10,594.0,0,
+2026-10-31,WhatsApp,Delhi,Filter Coffee,3,120,20,288.0,0,28
+2026-11-02,Instagram,Kolkata,Merch,4,650,10,2340.0,1,31
+2026-11-02,Walk-in,Bengaluru,Filter Coffee,1,120,0,120.0,0,
+2026-11-02,Walk-in,Mumbai,Cold Brew,2,220,0,440.0,0,
+2026-11-02,Website,Delhi,Merch,4,650,0,2600.0,0,41
+2026-11-02,Website,Kolkata,Cold Brew,1,220,10,198.0,0,31
+2026-11-03,Website,Bengaluru,Cold Brew,4,220,5,836.0,0,57
+2026-11-03,Website,Bengaluru,Filter Coffee,2,120,10,216.0,0,46
+2026-11-03,WhatsApp,Pune,Snacks,2,90,0,180.0,0,24
+2026-11-04,Instagram,Kolkata,Snacks,1,90,0,90.0,0,25
+2026-11-05,Instagram,Kolkata,Filter Coffee,3,120,10,324.0,0,27
+2026-11-05,Walk-in,Mumbai,Cold Brew,1,220,0,220.0,0,
+2026-11-06,Walk-in,Bengaluru,Cold Brew,4,220,20,704.0,0,
+2026-11-06,Walk-in,Kolkata,Beans 250g,3,480,0,1440.0,0,
+2026-11-06,WhatsApp,Mumbai,Beans 250g,4,480,0,1920.0,0,48
+2026-11-07,Instagram,Kolkata,Filter Coffee,1,120,10,108.0,0,38
+2026-11-07,Website,Kolkata,Filter Coffee,1,120,5,114.0,0,46
+2026-11-08,WhatsApp,Kolkata,Filter Coffee,1,120,0,120.0,0,30
+2026-11-09,WhatsApp,Delhi,Snacks,1,90,5,85.5,0,46
+2026-11-10,Walk-in,Delhi,Filter Coffee,2,120,0,240.0,0,
+2026-11-10,Website,Delhi,Filter Coffee,2,120,0,240.0,0,38
+2026-11-10,Website,Delhi,Merch,2,650,10,1170.0,0,28
+2026-11-10,WhatsApp,Pune,Cold Brew,2,220,10,396.0,0,35
+2026-11-11,Website,Bengaluru,Beans 250g,1,480,0,480.0,0,52
+2026-11-11,Website,Bengaluru,Cold Brew,1,220,0,220.0,0,37
+2026-11-12,Walk-in,Delhi,Cold Brew,2,220,0,440.0,0,
+2026-11-12,Website,Kolkata,Cold Brew,1,220,0,220.0,0,54
+2026-11-14,Walk-in,Kolkata,Snacks,4,90,15,306.0,1,
+2026-11-14,Website,Kolkata,Beans 250g,1,480,0,480.0,0,58
+2026-11-14,Website,Mumbai,Beans 250g,3,480,10,1296.0,0,68
+2026-11-15,Instagram,Mumbai,Beans 250g,3,480,10,1296.0,0,63
+2026-11-15,Walk-in,Delhi,Cold Brew,3,220,0,660.0,0,
+2026-11-17,Website,Pune,Snacks,5,90,0,450.0,0,31
+2026-11-17,WhatsApp,Bengaluru,Beans 250g,2,480,5,912.0,0,26
+2026-11-18,Instagram,Bengaluru,Merch,2,650,5,1235.0,0,39
+2026-11-18,Website,Bengaluru,Filter Coffee,1,120,10,108.0,0,36
+2026-11-18,Website,Bengaluru,Merch,3,650,0,1950.0,0,45
+2026-11-18,Website,Delhi,Cold Brew,1,220,0,220.0,1,49
+2026-11-19,Website,Kolkata,Filter Coffee,2,120,0,240.0,0,55
+2026-11-20,Instagram,Bengaluru,Filter Coffee,2,120,0,240.0,0,50
+2026-11-21,Instagram,Delhi,Cold Brew,1,220,0,220.0,1,36
+2026-11-21,Walk-in,Kolkata,Cold Brew,1,220,0,220.0,0,
+2026-11-21,WhatsApp,Delhi,Filter Coffee,1,120,0,120.0,0,22
+2026-11-21,WhatsApp,Kolkata,Cold Brew,2,220,10,396.0,0,37
+2026-11-22,Walk-in,Kolkata,Cold Brew,1,220,0,220.0,0,
+2026-11-22,Walk-in,Mumbai,Snacks,3,90,0,270.0,0,
+2026-11-22,WhatsApp,Kolkata,Beans 250g,60,480,10,25920.0,0,95
+2026-11-22,WhatsApp,Kolkata,Filter Coffee,2,120,15,204.0,0,20
+2026-11-22,WhatsApp,Kolkata,Merch,2,650,0,1300.0,0,45
+2026-11-23,Website,Delhi,Cold Brew,1,220,10,198.0,0,55
+2026-11-24,Website,Delhi,Cold Brew,1,220,15,187.0,0,41
+2026-11-25,Instagram,Kolkata,Filter Coffee,1,120,15,102.0,0,33
+2026-11-25,Website,Bengaluru,Cold Brew,2,220,5,418.0,1,30
+2026-11-25,Website,Kolkata,Cold Brew,1,220,5,209.0,0,37
+2026-11-26,Instagram,Delhi,Filter Coffee,1,120,0,120.0,0,29
+2026-11-26,Website,Bengaluru,Merch,3,650,5,1852.5,0,34
+2026-11-26,Website,Delhi,Cold Brew,2,220,0,440.0,0,49
+2026-11-26,Website,Delhi,Filter Coffee,1,120,0,120.0,0,56
+2026-11-26,Website,Delhi,Snacks,3,90,0,270.0,0,42
+2026-11-26,Website,Kolkata,Cold Brew,1,220,5,209.0,0,31
+2026-11-26,Website,Kolkata,Snacks,1,90,0,90.0,0,53
+2026-11-26,WhatsApp,Kolkata,Cold Brew,1,220,5,209.0,0,21
+2026-11-27,Website,Kolkata,Beans 250g,1,480,0,480.0,0,52
+2026-11-28,Instagram,Bengaluru,Snacks,1,90,0,90.0,0,36
+2026-11-28,Instagram,Kolkata,Cold Brew,4,220,15,748.0,1,25
+2026-11-28,Walk-in,Kolkata,Merch,2,650,0,1300.0,0,
+2026-11-29,Instagram,Kolkata,Cold Brew,1,220,5,209.0,0,28
+2026-11-29,WhatsApp,Bengaluru,Beans 250g,1,480,0,480.0,0,47
+2026-11-30,Instagram,Kolkata,Merch,1,650,20,520.0,1,46
+2026-11-30,Walk-in,Delhi,Filter Coffee,2,120,0,240.0,1,
+2026-11-30,Website,Kolkata,Beans 250g,1,480,0,480.0,0,45
+2026-11-30,WhatsApp,Bengaluru,Snacks,3,90,0,270.0,0,23
+2026-12-01,Walk-in,Mumbai,Filter Coffee,1,120,10,108.0,1,
+2026-12-02,Instagram,Mumbai,Beans 250g,1,480,5,456.0,0,38
+2026-12-02,Walk-in,Delhi,Cold Brew,4,220,0,880.0,0,
+2026-12-02,Website,Pune,Beans 250g,1,480,0,480.0,0,54
+2026-12-02,WhatsApp,Kolkata,Beans 250g,3,480,10,1296.0,0,42
+2026-12-02,WhatsApp,Kolkata,Filter Coffee,1,120,15,102.0,0,43
+2026-12-03,Walk-in,Kolkata,Filter Coffee,3,120,0,360.0,0,
+2026-12-03,Walk-in,Pune,Cold Brew,1,220,15,187.0,1,
+2026-12-03,Website,Mumbai,Cold Brew,2,220,0,440.0,0,73
+2026-12-03,WhatsApp,Delhi,Cold Brew,1,220,0,220.0,0,29
+2026-12-03,WhatsApp,Mumbai,Cold Brew,2,220,5,418.0,0,53
+2026-12-04,Instagram,Kolkata,Filter Coffee,1,120,10,108.0,1,25
+2026-12-04,Walk-in,Pune,Filter Coffee,1,120,15,102.0,0,
+2026-12-05,Walk-in,Kolkata,Cold Brew,4,220,0,880.0,0,
+2026-12-06,Walk-in,Bengaluru,Filter Coffee,2,120,10,216.0,0,
+2026-12-06,WhatsApp,Delhi,Filter Coffee,3,120,20,288.0,0,37
+2026-12-07,Instagram,Kolkata,Cold Brew,1,220,20,176.0,1,35
+2026-12-07,Walk-in,Bengaluru,Cold Brew,4,220,0,880.0,0,
+2026-12-07,Walk-in,Kolkata,Cold Brew,2,220,0,440.0,0,
+2026-12-07,Website,Pune,Cold Brew,4,220,0,880.0,0,30
+2026-12-08,Instagram,Kolkata,Beans 250g,1,480,5,456.0,0,24
+2026-12-08,Instagram,Kolkata,Cold Brew,2,220,10,396.0,0,22
+2026-12-08,Walk-in,Kolkata,Cold Brew,2,220,0,440.0,0,
+2026-12-08,WhatsApp,Kolkata,Filter Coffee,1,120,0,120.0,0,20
+2026-12-09,Website,Kolkata,Filter Coffee,2,120,0,240.0,0,48
+2026-12-09,WhatsApp,Bengaluru,Cold Brew,3,220,5,627.0,0,30
+2026-12-10,Instagram,Bengaluru,Snacks,2,90,10,162.0,0,48
+2026-12-10,Walk-in,Kolkata,Beans 250g,2,480,10,864.0,0,
+2026-12-10,Walk-in,Kolkata,Snacks,1,90,10,81.0,0,
+2026-12-10,Website,Kolkata,Cold Brew,3,220,10,594.0,0,58
+2026-12-10,Website,Pune,Filter Coffee,2,120,0,240.0,0,40
+2026-12-10,Website,Pune,Merch,3,650,0,1950.0,0,56
+2026-12-11,Walk-in,Bengaluru,Cold Brew,4,220,5,836.0,0,
+2026-12-11,Website,Kolkata,Filter Coffee,1,120,0,120.0,0,50
+2026-12-11,Website,Kolkata,Snacks,3,90,5,256.5,1,51
+2026-12-11,WhatsApp,Mumbai,Cold Brew,5,220,5,1045.0,0,38
+2026-12-12,Website,Delhi,Cold Brew,1,220,15,187.0,0,54
+2026-12-12,Website,Kolkata,Beans 250g,2,480,15,816.0,0,36
+2026-12-12,WhatsApp,Kolkata,Beans 250g,2,480,5,912.0,0,33
+2026-12-13,Instagram,Delhi,Filter Coffee,2,120,15,204.0,0,36
+2026-12-13,Instagram,Kolkata,Beans 250g,4,480,20,1536.0,0,27
+2026-12-13,WhatsApp,Kolkata,Filter Coffee,1,120,15,102.0,0,47
+2026-12-14,Instagram,Bengaluru,Snacks,1,90,15,76.5,1,39
+2026-12-14,Walk-in,Kolkata,Filter Coffee,3,120,10,324.0,0,
+2026-12-14,Website,Delhi,Cold Brew,5,220,0,1100.0,0,28
+2026-12-14,WhatsApp,Mumbai,Filter Coffee,2,120,20,192.0,0,54
+2026-12-15,Instagram,Kolkata,Cold Brew,4,220,5,836.0,0,21
+2026-12-15,Website,Kolkata,Cold Brew,1,220,5,209.0,0,35
+2026-12-15,Website,Kolkata,Snacks,2,90,0,180.0,0,31
+2026-12-15,WhatsApp,Delhi,Cold Brew,3,220,0,660.0,0,24
+2026-12-16,Instagram,Bengaluru,Filter Coffee,3,120,5,342.0,0,28
+2026-12-16,Instagram,Delhi,Filter Coffee,3,120,15,306.0,0,26
+2026-12-17,Website,Kolkata,Beans 250g,1,480,15,408.0,0,48
+2026-12-18,Walk-in,Kolkata,Filter Coffee,2,120,0,240.0,0,
+2026-12-18,Website,Bengaluru,Cold Brew,4,220,5,836.0,0,44
+2026-12-19,Instagram,Kolkata,Snacks,2,90,15,153.0,0,20
+2026-12-19,Instagram,Pune,Filter Coffee,2,120,5,228.0,0,24
+2026-12-19,Website,Pune,Cold Brew,3,220,0,660.0,1,51
+2026-12-20,Instagram,Kolkata,Cold Brew,3,220,25,495.0,0,45
+2026-12-20,Instagram,Pune,Cold Brew,3,220,10,594.0,0,37
+2026-12-20,Walk-in,Kolkata,Beans 250g,3,480,10,1296.0,1,
+2026-12-20,WhatsApp,Kolkata,Filter Coffee,3,120,5,342.0,0,27

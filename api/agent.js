@@ -13,7 +13,7 @@ const key = () => process.env.GEMINI_API_KEY || '';
 
 export const config = { maxDuration: 60 };
 
-async function callModelOnce(model, prompt, { temperature = 0.2, timeoutMs = 12000 } = {}) {
+async function callModelOnce(model, prompt, { temperature = 0.2, timeoutMs = 20000 } = {}) {
   if (!key()) throw new Error('no_api_key');
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -46,16 +46,19 @@ function retryable(err) {
 }
 
 async function callModel(prompt, opts = {}) {
+  const deadline = opts.deadline || Date.now() + 50000;
   let lastErr = null;
   for (const model of MODEL_CHAIN) {
     for (let attempt = 0; attempt < 2; attempt++) {
+      const remaining = deadline - Date.now();
+      if (remaining < 4000) throw lastErr || new Error('model_deadline_exceeded');
       try {
-        const text = await callModelOnce(model, prompt, opts);
+        const text = await callModelOnce(model, prompt, { ...opts, timeoutMs: Math.min(opts.timeoutMs || 20000, remaining) });
         return { text, model };
       } catch (err) {
         lastErr = err;
         if (!retryable(err)) break;
-        await sleep(350 * (attempt + 1));
+        await sleep(300 * (attempt + 1));
       }
     }
   }
@@ -76,7 +79,7 @@ function planPrompt(prof, question) {
     `The user${question ? ` asked: "${question}"` : ' uploaded a spreadsheet and asked for a decision brief.'}`,
     '',
     'DATASET PROFILE (computed by code, trust it):',
-    JSON.stringify(prof, null, 1).slice(0, 6000),
+    JSON.stringify(prof).slice(0, 3500),
     '',
     'TOOLS YOU CAN CALL:',
     JSON.stringify(TOOL_CATALOGUE, null, 1),
@@ -100,10 +103,10 @@ function briefPrompt(prof, results, question) {
     `The user${question ? ` asked: "${question}"` : ' asked for a decision brief.'}`,
     '',
     'DATASET PROFILE:',
-    JSON.stringify(prof, null, 1).slice(0, 4000),
+    JSON.stringify(prof).slice(0, 2500),
     '',
     'RESULTS OF THE TOOLS YOU RAN (the only numbers you may use):',
-    JSON.stringify(compact, null, 1).slice(0, 9000),
+    JSON.stringify(compact).slice(0, 6000),
     '',
     'Write the brief. Rules:',
     '- Every number you state must appear in the tool results. Never compute a new number yourself.',
@@ -201,9 +204,10 @@ export default async function handler(req, res) {
   let brief = null;
   let modelError = null;
   let usedModel = null;
+  const deadline = Date.now() + 50000;
 
   try {
-    const planCall = await callModel(planPrompt(prof, question));
+    const planCall = await callModel(planPrompt(prof, question), { deadline });
     usedModel = planCall.model;
     const plan = parseJSONLoose(planCall.text);
     reasoning = typeof plan.reasoning === 'string' ? plan.reasoning.slice(0, 400) : '';
@@ -211,7 +215,7 @@ export default async function handler(req, res) {
     if (!calls.length) throw new Error('model_chose_no_tools');
     results = executePlan(dataset, calls, trace, warnings);
     if (!results.length) throw new Error('no_tool_results');
-    const briefCall = await callModel(briefPrompt(prof, results, question), { temperature: 0.3 });
+    const briefCall = await callModel(briefPrompt(prof, results, question), { temperature: 0.3, deadline });
     usedModel = briefCall.model;
     const parsed = parseJSONLoose(briefCall.text);
     const ids = new Set(results.map((_, i) => `r${i + 1}`));

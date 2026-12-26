@@ -4,9 +4,9 @@
 
 import { parseCSV, profile, runTool, TOOL_CATALOGUE } from '../lib/tools.js';
 
-const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+const MODEL = process.env.GEMINI_MODEL || 'gemini-flash-lite-latest';
 // Free-tier models occasionally answer 503 (high demand). Try the next name before giving up.
-const MODEL_CHAIN = [...new Set([MODEL, 'gemini-3.5-flash', 'gemini-3.5-flash-lite'])];
+const MODEL_CHAIN = [...new Set([MODEL, 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3.5-flash'])];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const BASE = process.env.GEMINI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta';
 const key = () => process.env.GEMINI_API_KEY || '';

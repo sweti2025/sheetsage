@@ -1,0 +1,13 @@
+{
+  "name": "sheetsage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SheetSage - an AI agent that turns a messy spreadsheet into a decision brief",
+  "scripts": {
+    "test": "node test/run.mjs"
+  },
+  "dependencies": {
+    "puppeteer": "^26.3.0"
+  }
+}

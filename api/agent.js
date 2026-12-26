@@ -178,6 +178,17 @@ function fallbackBrief(prof, results) {
 
 export default async function handler(req, res) {
   if (req.method === 'GET') {
+    if (String(req.url || '').includes('models') && key()) {
+      try {
+        const r = await fetch(`${BASE}/models?key=${key()}&pageSize=50`);
+        const j = await r.json();
+        const names = (j.models || []).map((m) => (m.name || '').replace('models/', ''))
+          .filter((n) => /flash|pro/.test(n));
+        return res.status(200).json({ ok: r.ok, models: names });
+      } catch (err) {
+        return res.status(500).json({ ok: false, error: err.message });
+      }
+    }
     return res.status(200).json({ ok: true, service: 'sheetsage', model: MODEL, hasKey: Boolean(key()) });
   }
   if (req.method !== 'POST') return res.status(405).json({ error: 'Use POST.' });

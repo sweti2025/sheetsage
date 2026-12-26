@@ -5,17 +5,20 @@
 import { parseCSV, profile, runTool, TOOL_CATALOGUE } from '../lib/tools.js';
 
 const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+// Free-tier models occasionally answer 503 (high demand). Try the next name before giving up.
+const MODEL_CHAIN = [...new Set([MODEL, 'gemini-3.5-flash', 'gemini-3.5-flash-lite'])];
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const BASE = process.env.GEMINI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta';
 const key = () => process.env.GEMINI_API_KEY || '';
 
 export const config = { maxDuration: 60 };
 
-async function callModel(prompt, { temperature = 0.2, timeoutMs = 22000 } = {}) {
+async function callModelOnce(model, prompt, { temperature = 0.2, timeoutMs = 12000 } = {}) {
   if (!key()) throw new Error('no_api_key');
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    const res = await fetch(`${BASE}/models/${MODEL}:generateContent?key=${key()}`, {
+    const res = await fetch(`${BASE}/models/${model}:generateContent?key=${key()}`, {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({
@@ -35,6 +38,28 @@ async function callModel(prompt, { temperature = 0.2, timeoutMs = 22000 } = {}) 
   } finally {
     clearTimeout(timer);
   }
+}
+
+function retryable(err) {
+  const m = String(err && err.message);
+  return /model_http_(429|500|502|503|504)/.test(m) || /abort|timeout|fetch failed|network/i.test(m);
+}
+
+async function callModel(prompt, opts = {}) {
+  let lastErr = null;
+  for (const model of MODEL_CHAIN) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const text = await callModelOnce(model, prompt, opts);
+        return { text, model };
+      } catch (err) {
+        lastErr = err;
+        if (!retryable(err)) break;
+        await sleep(350 * (attempt + 1));
+      }
+    }
+  }
+  throw lastErr || new Error('model_unavailable');
 }
 
 function parseJSONLoose(text) {
@@ -175,17 +200,20 @@ export default async function handler(req, res) {
   let results = [];
   let brief = null;
   let modelError = null;
+  let usedModel = null;
 
   try {
-    const planRaw = await callModel(planPrompt(prof, question));
-    const plan = parseJSONLoose(planRaw);
+    const planCall = await callModel(planPrompt(prof, question));
+    usedModel = planCall.model;
+    const plan = parseJSONLoose(planCall.text);
     reasoning = typeof plan.reasoning === 'string' ? plan.reasoning.slice(0, 400) : '';
     const calls = Array.isArray(plan.tool_calls) ? plan.tool_calls.slice(0, 4) : [];
     if (!calls.length) throw new Error('model_chose_no_tools');
     results = executePlan(dataset, calls, trace, warnings);
     if (!results.length) throw new Error('no_tool_results');
-    const briefRaw = await callModel(briefPrompt(prof, results, question), { temperature: 0.3 });
-    const parsed = parseJSONLoose(briefRaw);
+    const briefCall = await callModel(briefPrompt(prof, results, question), { temperature: 0.3 });
+    usedModel = briefCall.model;
+    const parsed = parseJSONLoose(briefCall.text);
     const ids = new Set(results.map((_, i) => `r${i + 1}`));
     const findings = (Array.isArray(parsed.findings) ? parsed.findings : [])
       .map((f) => ({
@@ -214,7 +242,7 @@ export default async function handler(req, res) {
 
   return res.status(200).json({
     mode,
-    model: mode === 'agent' ? MODEL : null,
+    model: mode === 'agent' ? (usedModel || MODEL) : null,
     modelError,
     reasoning,
     profile: { rowCount: prof.rowCount, columnCount: prof.columnCount, columns: prof.columns },

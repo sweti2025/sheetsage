@@ -4,7 +4,7 @@
 
 import { parseCSV, profile, runTool, TOOL_CATALOGUE } from '../lib/tools.js';
 
-const MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const BASE = process.env.GEMINI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta';
 const key = () => process.env.GEMINI_API_KEY || '';
 

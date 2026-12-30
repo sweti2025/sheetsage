@@ -3,3 +3,6 @@ node_modules/
 *.log
 package-lock.json
 record.mjs
+.env
+.env.local
+.vercel

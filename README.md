@@ -40,6 +40,8 @@ If the model call fails (no key, quota, bad JSON twice), the app does **not** sh
 
 ## Run it locally
 
+Node 20.11 or newer. `dev-server.mjs` uses `import.meta.dirname`, which was added in Node 20.11.
+
 ```bash
 node dev-server.mjs        # http://localhost:3000
 ```

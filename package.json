@@ -7,6 +7,9 @@
   "scripts": {
     "test": "node test/run.mjs"
   },
+  "engines": {
+    "node": ">=20.11"
+  },
   "dependencies": {
     "puppeteer": "^26.3.0"
   }

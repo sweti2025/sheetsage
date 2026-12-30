@@ -50,7 +50,7 @@ Set `GEMINI_API_KEY` to enable the agent path; without it the app runs the fallb
 GEMINI_API_KEY=... node dev-server.mjs
 ```
 
-Optional environment variables: `GEMINI_MODEL` (default `gemini-3.5-flash-lite`), `GEMINI_BASE_URL`.
+Optional environment variables: `GEMINI_MODEL` (default `gemini-flash-lite-latest`), `GEMINI_BASE_URL`.
 
 ## Test
 
